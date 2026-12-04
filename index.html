@@ -1,58 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MindLab - Cognitive Testing</title>
-        <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindLab - To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    </head>
-    <body>
+    <div class="container">
+
         <header>
             <h1>MindLab</h1>
-            <p>Interactive Cognitive Testing Platform</p>
-
+            <p>Your daily task manager</p>
         </header>
-        <main>
-            <section class="welcome">
-                <h2>Explore Your Mind</h2>
-                <p>
-                    Discover interactive activities related to attention, reaction time and memory.
-                </p>
-            </section>
-            <section class="experiments">
-                <div class="card">
-                    <h3>Stroop Effect</h3>
-                    <p>
-                        Explore selective attention and colour recognition.
-                    </p>
-                    <button onclick="startStroop()">
-                        Start Experiment
-                    </button>
-                </div>
-                <div class="card">
-                    <h3>Memory Test</h3>
-                    <p>
-                        Test your ability to remember digit sequences.
-                    </p>
-                    <button onclick="startMemory ()">
-                        Start Experiment
-                    </button>
-                </div>
-            </section>
-            <section id="experiment-area">
-                <h2>Experiment Area</h2>
-                <p id="instruction">
-                    Choose an experiment to begin.
-                </p>
-                <div id="test-content"></div>
 
-            </section>
+        <div class="task-container">
 
-        </main>
+            <h2>My To-Do List</h2>
+            <p class="subtitle">Plan your day and stay productive!</p>
+
+            <div class="input-box">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task...">
+                <button onclick="addTask()">Add Task</button>
+            </div>
+
+            <div class="task-info">
+                <div>
+                    <h3 id="total">0</h3>
+                    <p>Total Tasks</p>
+                </div>
+                <div>
+                    <h3 id="done">0</h3>
+                    <p>Completed</p>
+                </div>
+                <div>
+                    <h3 id="pending">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <button onclick="showTasks('all')">All</button>
+                <button onclick="showTasks('pending')">Pending</button>
+                <button onclick="showTasks('completed')">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="empty">No tasks yet. Add your first task!</p>
+
+        </div>
+
         <footer>
-            <p>MindLab | Educational Cognitive Science Project</p>
+            <p>MindLab © 2026 | Stay Focused, Stay Productive</p>
         </footer>
-        <script src="script.js"></script>
-    </body>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
