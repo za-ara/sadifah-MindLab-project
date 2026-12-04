@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MindLab - Cognitive Testing</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <header>
+            <h1>MindLab</h1>
+            <p>Interactive Cognitive Testing Platform</p>
+
+        </header>
+        <main>
+            <section class="welcome">
+                <h2>Explore Your Mind</h2>
+                <p>
+                    Discover interactive activities related to attention, reaction time and memory.
+                </p>
+            </section>
+            <section class="experiments">
+                <div class="card">
+                    <h3>Stroop Effect</h3>
+                    <p>
+                        Explore selective attention and colour recognition.
+                    </p>
+                    <button onclick="startStroop()">
+                        Start Experiment
+                    </button>
+                </div>
+                <div class="card">
+                    <h3>Memory Test</h3>
+                    <p>
+                        Test your ability to remember digit sequences.
+                    </p>
+                    <button onclick="startMemory ()">
+                        Start Experiment
+                    </button>
+                </div>
+            </section>
+            <section id="experiment-area">
+                <h2>Experiment Area</h2>
+                <p id="instruction">
+                    Choose an experiment to begin.
+                </p>
+                <div id="test-content"></div>
+
+            </section>
+
+        </main>
+        <footer>
+            <p>MindLab | Educational Cognitive Science Project</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
